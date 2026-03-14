@@ -1,0 +1,55 @@
+* {
+     box-sizing: border-box;
+}
+
+body {
+     display: flex;
+     align-items: center;
+     justify-content: center;
+}
+
+#drum-machine {
+     display: flex;
+     flex-direction: column;
+     align-items: center;
+     justify-content: center;
+     height: 600px;
+     width: 450px;
+     background-color: rgb(46, 46, 46);
+     margin-top: 20px;
+     gap: 80px;
+}
+
+#pad-bank {
+     display: grid;
+     grid-template-columns: repeat(3, 1fr);
+     gap: 15px;
+}
+
+.drum-pad {
+     height: 80px;
+     width: 75px;
+     border: 1px solid transparent;
+     border-radius: 5px;
+     background-color: rgb(241, 241, 171);
+     transition: all 0.3s ease;
+}
+
+.drum-pad:hover {
+     border: 1px solid rgb(241, 241, 171);
+     color: rgb(241, 241, 171);
+     background-color: rgb(0, 0, 0);
+}
+
+#display {
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     width: 240px;
+     height: 55px;
+     border: 1px solid rgb(241, 241, 171);
+     color: rgb(241, 241, 171);
+     background-color: rgb(0, 0, 0);
+}
+
+
